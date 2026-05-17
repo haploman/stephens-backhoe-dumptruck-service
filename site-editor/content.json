@@ -1,0 +1,117 @@
+{
+  "stub_slug": "stephens-backhoe-dumptruck-service",
+  "header_call_label": "Call",
+  "business": {
+    "name": "Stephen's Backhoe & Dumptruck Service",
+    "tagline": "Backhoe, dump truck, trenching, and excavation services",
+    "service_area": "Burley and rural southern Idaho",
+    "phone": "(208) 438-5043"
+  },
+  "hero": {
+    "headline": "Backhoe, Dump Truck & Trenching in Burley, ID",
+    "body": "Practical equipment, clear timelines, and a jobsite-ready approach for rural properties. Tell us what you’re building and we’ll help you plan the next step.",
+    "primary_cta_text": "Request a Quote",
+    "secondary_cta_text": "See Services",
+    "image": "/assets/stephens-backhoe-hero.png",
+    "image_alt": "Backhoe cutting a trench across open Idaho farmland at golden hour"
+  },
+  "trust_row": ["Fast scheduling", "Jobsite-ready equipment", "Local service"],
+  "services_heading": "Excavation done right—start to finish",
+  "services_intro": "From trenching and small excavation to hauling and gravel delivery, we keep it straightforward: scope the work, confirm access, and get it done cleanly.",
+  "services": [
+    {
+      "icon": "TR",
+      "title": "Trenching",
+      "description": "Utility trenches for water lines, sewer, irrigation, conduit, and drainage with clean lines and realistic access planning."
+    },
+    {
+      "icon": "BH",
+      "title": "Backhoe work",
+      "description": "Small excavation for pads, footings, culverts, and general digging—dialed to the site conditions and the job plan."
+    },
+    {
+      "icon": "DT",
+      "title": "Dump truck hauling",
+      "description": "Haul-off and material moves for dirt, gravel, and debris with jobsite coordination that keeps things moving."
+    },
+    {
+      "icon": "GF",
+      "title": "Gravel & fill delivery",
+      "description": "Gravel, base, and fill delivered where you need it—driveway refreshes, pads, and general material staging."
+    },
+    {
+      "icon": "DP",
+      "title": "Driveway prep",
+      "description": "Prep and rework for rural driveways: drainage, base, and smoothing so it holds up through seasons and traffic."
+    },
+    {
+      "icon": "SC",
+      "title": "Site cleanup",
+      "description": "Finish passes, shaping, and cleanup so your site is ready for the next trade, pour, or inspection."
+    }
+  ],
+  "typical_jobs_label": "Typical jobs",
+  "typical_jobs": ["Water lines", "Sewer lines", "Footings", "Small pads", "Culverts", "Drainage"],
+  "services_cta_text": "Request a Quote",
+  "work": {
+    "heading": "Recent work patterns",
+    "intro": "Every site is different, but the goal is consistent: clean cuts, careful access, and a finished job that’s ready for what comes next.",
+    "items": [
+      {
+        "title": "Utility trenching",
+        "text": "Straight runs, tidy spoil placement, and a plan for crossings and tie-ins.",
+        "image": "/assets/work-trenching.png",
+        "alt": "Fresh utility trench line across a rural property at sunset"
+      },
+      {
+        "title": "Small excavation",
+        "text": "Pads, footings, and site shaping with practical machine access and staging.",
+        "image": "/assets/work-excavation.png",
+        "alt": "Compact excavator working a small pad near a rural property"
+      },
+      {
+        "title": "Gravel delivery",
+        "text": "Material drops placed where you need them for driveways, pads, and backfill support.",
+        "image": "/assets/work-gravel.png",
+        "alt": "Dump truck delivering gravel on a rural driveway in golden hour light"
+      }
+    ]
+  },
+  "service_area": {
+    "heading": "Service area",
+    "body": "Based in Burley with rural-friendly scheduling and equipment. If you’re outside town limits, that’s normal—tell us where the job is and we’ll confirm coverage.",
+    "map_label": "Southern Idaho",
+    "places": ["Burley", "Rupert", "Heyburn", "Declo", "Malta", "Oakley", "Albion"],
+    "note": "And nearby rural areas across southern Idaho."
+  },
+  "form": {
+    "service_options": [
+      "Trenching",
+      "Backhoe work",
+      "Dump truck hauling",
+      "Gravel/fill delivery",
+      "Driveway prep",
+      "Site cleanup",
+      "Not sure — describe it"
+    ]
+  },
+  "contact": {
+    "heading": "Request a quote",
+    "body": "Share the job location, what you need done, and your timeline. If it’s urgent, call—sometimes we can work you in.",
+    "hours": "Call/text for scheduling",
+    "form_cta": "Send Request",
+    "form_note": "We’ll use your details to follow up about scope, access, and timing.",
+    "callout_heading": "Prefer to talk it through first?",
+    "callout_cta": "Call (208) 438-5043",
+    "micro_note": "Response times vary—urgent jobs welcome."
+  },
+  "chatbot": {
+    "title": "Business assistant",
+    "greeting": "Ask a question and we can help with next steps.",
+    "launcher_label": "Ask a question"
+  },
+  "footer": {
+    "tagline": "Backhoe, dump truck, trenching, and excavation services in Burley and rural southern Idaho.",
+    "legal": "Licensed/insured as applicable. Estimates available."
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "title": "Stub Website Editor",
+  "description": "Editable content for this site.",
+  "fields": [
+    {
+      "name": "business",
+      "type": "object",
+      "label": "Business Basics",
+      "fields": [
+        { "name": "name", "type": "text", "label": "Business name" },
+        { "name": "tagline", "type": "text", "label": "Tagline" },
+        { "name": "service_area", "type": "text", "label": "Service area" },
+        { "name": "phone", "type": "tel", "label": "Phone number" }
+      ]
+    },
+    {
+      "name": "hero",
+      "type": "object",
+      "label": "Top Section",
+      "fields": [
+        { "name": "headline", "type": "text", "label": "Headline" },
+        { "name": "body", "type": "textarea", "label": "Supporting copy" },
+        { "name": "primary_cta_text", "type": "text", "label": "Primary button text" },
+        { "name": "secondary_cta_text", "type": "text", "label": "Secondary button text" },
+        { "name": "image", "type": "image", "label": "Hero image" },
+        { "name": "image_alt", "type": "text", "label": "Hero image description" }
+      ]
+    },
+    {
+      "name": "trust_row",
+      "type": "list",
+      "label": "Top Trust Row",
+      "item": { "type": "text", "label": "Trust item" }
+    },
+    { "name": "services_heading", "type": "text", "label": "Services heading" },
+    { "name": "services_intro", "type": "textarea", "label": "Services intro" },
+    {
+      "name": "services",
+      "type": "list",
+      "label": "Services",
+      "itemFields": [
+        { "name": "icon", "type": "text", "label": "Short icon label" },
+        { "name": "title", "type": "text", "label": "Service title" },
+        { "name": "description", "type": "textarea", "label": "Service description" }
+      ]
+    },
+    { "name": "typical_jobs_label", "type": "text", "label": "Typical jobs label" },
+    {
+      "name": "typical_jobs",
+      "type": "list",
+      "label": "Typical jobs",
+      "item": { "type": "text", "label": "Job" }
+    },
+    { "name": "services_cta_text", "type": "text", "label": "Services section CTA text" },
+    {
+      "name": "work",
+      "type": "object",
+      "label": "Work Gallery",
+      "fields": [
+        { "name": "heading", "type": "text", "label": "Heading" },
+        { "name": "intro", "type": "textarea", "label": "Intro" },
+        {
+          "name": "items",
+          "type": "list",
+          "label": "Gallery items",
+          "itemFields": [
+            { "name": "title", "type": "text", "label": "Title" },
+            { "name": "text", "type": "textarea", "label": "Text" },
+            { "name": "image", "type": "image", "label": "Image" },
+            { "name": "alt", "type": "text", "label": "Image description" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "service_area",
+      "type": "object",
+      "label": "Service Area",
+      "fields": [
+        { "name": "heading", "type": "text", "label": "Heading" },
+        { "name": "body", "type": "textarea", "label": "Supporting copy" },
+        { "name": "map_label", "type": "text", "label": "Map label" },
+        {
+          "name": "places",
+          "type": "list",
+          "label": "Places served",
+          "item": { "type": "text", "label": "Place" }
+        },
+        { "name": "note", "type": "textarea", "label": "Note" }
+      ]
+    },
+    {
+      "name": "form",
+      "type": "object",
+      "label": "Inquiry Form",
+      "fields": [
+        {
+          "name": "service_options",
+          "type": "list",
+          "label": "Service dropdown options",
+          "item": { "type": "text", "label": "Option" }
+        }
+      ]
+    },
+    {
+      "name": "contact",
+      "type": "object",
+      "label": "Contact Section",
+      "fields": [
+        { "name": "heading", "type": "text", "label": "Heading" },
+        { "name": "body", "type": "textarea", "label": "Supporting copy" },
+        { "name": "hours", "type": "text", "label": "Scheduling note" },
+        { "name": "form_cta", "type": "text", "label": "Form button text" },
+        { "name": "form_note", "type": "textarea", "label": "Form note" },
+        { "name": "callout_heading", "type": "text", "label": "Callout heading" },
+        { "name": "callout_cta", "type": "text", "label": "Callout button text" },
+        { "name": "micro_note", "type": "text", "label": "Micro note" }
+      ]
+    },
+    {
+      "name": "chatbot",
+      "type": "object",
+      "label": "Chatbot Widget",
+      "fields": [
+        { "name": "title", "type": "text", "label": "Widget title" },
+        { "name": "greeting", "type": "textarea", "label": "Greeting" },
+        { "name": "launcher_label", "type": "text", "label": "Launcher label" }
+      ]
+    },
+    {
+      "name": "footer",
+      "type": "object",
+      "label": "Footer",
+      "fields": [
+        { "name": "tagline", "type": "textarea", "label": "Footer tagline" },
+        { "name": "legal", "type": "textarea", "label": "Footer legal line" }
+      ]
+    }
+  ]
+}

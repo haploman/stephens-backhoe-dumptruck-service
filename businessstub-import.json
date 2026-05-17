@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "listing": {
+    "domain": "stephensbackhoedumptruckserviceid.localsearch.com",
+    "slug": "stephens-backhoe-dumptruck-service",
+    "title": "Stephen's Backhoe & Dumptruck Service",
+    "niche": "Backhoe, dump truck, trenching, and excavation",
+    "city": "Burley",
+    "region": "ID",
+    "summary": "Rural-friendly excavation and trenching website package for Burley and southern Idaho.",
+    "description": "Stephen's Backhoe & Dumptruck Service is packaged as a Workers-backed local-service stub for trenching, backhoe work, hauling, and gravel/fill delivery across Burley and nearby rural southern Idaho. The site includes editable content, a conversion-focused services layout, a small work gallery with generated visuals, a BusinessStub chatbot widget, and server-side inquiry + chatbot proxy routes ready for BusinessStub intake once the Worker secret is configured.",
+    "value_proposition": "A focused excavation/trenching site gives rural property owners a clear path to request quotes and describe jobsite access—without relying on a directory profile alone.",
+    "purchase_price": 5000,
+    "rental_price": 425,
+    "rent_to_own_price": 595,
+    "status": "available",
+    "preview_url": "",
+    "thumbnail_url": "",
+    "seo_title": "Stephen's Backhoe & Dumptruck Service | Burley, ID",
+    "seo_description": "Trenching, backhoe work, hauling, and gravel delivery in Burley and rural southern Idaho. Request a quote.",
+    "internal_notes": "Prospect #98. Selected as top-scoring eligible prospect (score 138) on 2026-05-17. Source evidence: YellowPages listing for Burley general contractors category; notes indicate a LocalSearch profile at stephensbackhoedumptruckserviceid.localsearch.com and public phone (208) 438-5043. Domain field reflects the directory/LocalSearch URL for matching context; domain ownership is not verified and is not included as a transferable asset. Build pattern: standalone Workers-backed static site with build-time site-editor content, same-origin /api/inquiry + /api/chatbot proxy routes, and generated visual assets. Remaining setup after deploy: set Worker secret STUB_INTAKE_KEY, run import validation, and approve/import draft in admin.",
+    "featured": false,
+    "archived": false,
+    "hidden": false,
+    "included_assets": [
+      "Website",
+      "Lead capture",
+      "Server-side inquiry proxy",
+      "Chatbot widget + proxy",
+      "Website editor",
+      "Repo / codebase"
+    ],
+    "transfer_checklist": [
+      { "label": "Repo access documented", "done": false },
+      { "label": "Dedicated domain verified or selected", "done": false },
+      { "label": "Cloudflare Worker created", "done": false },
+      { "label": "STUB_INTAKE_KEY configured as Worker secret", "done": false },
+      { "label": "Inquiry + chatbot proxy tested", "done": false },
+      { "label": "Site editor content publishing verified", "done": false }
+    ]
+  },
+  "repo": {
+    "owner": "",
+    "name": "",
+    "branch": "main",
+    "schema_path": "site-editor/schema.json",
+    "content_path": "site-editor/content.json",
+    "preview_url": "",
+    "build_hook_url": ""
+  },
+  "site_editor": {
+    "enabled": true
+  },
+  "operations": {
+    "analytics_enabled": false,
+    "analytics_hostname": "stephensbackhoedumptruckserviceid.localsearch.com",
+    "cloudflare_zone_id": "",
+    "owner_email": "",
+    "owner_name": "",
+    "owner_notification_email": "",
+    "site_intake_key": "",
+    "chatbot_enabled": true,
+    "chatbot_mode": "service_concierge",
+    "chatbot_title": "Business assistant",
+    "chatbot_greeting": "Ask a question and we can help with next steps.",
+    "chatbot_knowledge": "Services: trenching, backhoe work, dump truck hauling, gravel/fill delivery, driveway prep, and site cleanup. Service area: Burley plus nearby rural southern Idaho (including Rupert, Heyburn, Declo, Malta, Oakley, Albion). For a quote: share job location, service needed, timeline, and any access constraints.",
+    "chatbot_lead_prompt": "If you want a follow-up, share your name, phone, job location, and what you need done.",
+    "custom_email_enabled": false,
+    "resend_from_email": "",
+    "resend_reply_domain": "",
+    "resend_api_key": "",
+    "traffic_last_30_days": 0,
+    "leads_last_30_days": 0,
+    "conversion_rate": 0,
+    "domain_age_months": 0,
+    "original_registration_at": "",
+    "last_transfer_at": ""
+  }
+}
+
