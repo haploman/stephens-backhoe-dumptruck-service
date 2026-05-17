@@ -14,11 +14,11 @@
     "rental_price": 425,
     "rent_to_own_price": 595,
     "status": "available",
-    "preview_url": "",
+    "preview_url": "https://stephens-backhoe-dumptruck-service.hap-loman.workers.dev",
     "thumbnail_url": "",
     "seo_title": "Stephen's Backhoe & Dumptruck Service | Burley, ID",
     "seo_description": "Trenching, backhoe work, hauling, and gravel delivery in Burley and rural southern Idaho. Request a quote.",
-    "internal_notes": "Prospect #98. Selected as top-scoring eligible prospect (score 138) on 2026-05-17. Source evidence: YellowPages listing for Burley general contractors category; notes indicate a LocalSearch profile at stephensbackhoedumptruckserviceid.localsearch.com and public phone (208) 438-5043. Domain field reflects the directory/LocalSearch URL for matching context; domain ownership is not verified and is not included as a transferable asset. Build pattern: standalone Workers-backed static site with build-time site-editor content, same-origin /api/inquiry + /api/chatbot proxy routes, and generated visual assets. Remaining setup after deploy: set Worker secret STUB_INTAKE_KEY, run import validation, and approve/import draft in admin.",
+    "internal_notes": "Prospect #98. Selected as top-scoring eligible prospect (score 138) on 2026-05-17. Source evidence: YellowPages listing for Burley general contractors category; notes indicate a LocalSearch profile at stephensbackhoedumptruckserviceid.localsearch.com and public phone (208) 438-5043. Domain field reflects the directory/LocalSearch URL for matching context; domain ownership is not verified and is not included as a transferable asset. Design differentiation: rugged dark-slate + clay/orange excavation aesthetic with work-gallery cards, rural job intake form fields, and a service-area map card—distinct from the recent auto-shop and contractor brochure grids. Build pattern: standalone Workers-backed static site with build-time site-editor content, same-origin /api/inquiry + /api/chatbot proxy routes, and generated visual assets. GitHub repository: https://github.com/haploman/stephens-backhoe-dumptruck-service. Worker preview: https://stephens-backhoe-dumptruck-service.hap-loman.workers.dev. STUB_INTAKE_KEY is intentionally blank in this committed JSON and must be set as a Worker secret + included only in the import payload.",
     "featured": false,
     "archived": false,
     "hidden": false,
@@ -31,21 +31,21 @@
       "Repo / codebase"
     ],
     "transfer_checklist": [
-      { "label": "Repo access documented", "done": false },
+      { "label": "Repo access documented", "done": true },
       { "label": "Dedicated domain verified or selected", "done": false },
-      { "label": "Cloudflare Worker created", "done": false },
+      { "label": "Cloudflare Worker created", "done": true },
       { "label": "STUB_INTAKE_KEY configured as Worker secret", "done": false },
       { "label": "Inquiry + chatbot proxy tested", "done": false },
       { "label": "Site editor content publishing verified", "done": false }
     ]
   },
   "repo": {
-    "owner": "",
-    "name": "",
+    "owner": "haploman",
+    "name": "stephens-backhoe-dumptruck-service",
     "branch": "main",
     "schema_path": "site-editor/schema.json",
     "content_path": "site-editor/content.json",
-    "preview_url": "",
+    "preview_url": "https://stephens-backhoe-dumptruck-service.hap-loman.workers.dev",
     "build_hook_url": ""
   },
   "site_editor": {
@@ -77,4 +77,3 @@
     "last_transfer_at": ""
   }
 }
-
